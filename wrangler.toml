@@ -1,0 +1,14 @@
+name = "redunxt-tg-notifier"
+main = "cloudflare/worker.ts"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+[vars]
+EDUNEXT_SCHOOL_DOMAIN = "dpsharni.edunext2.com"
+
+[[kv_namespaces]]
+binding = "EDUNEXT_STATE"
+id = "ee2b8387518546879d6a822e71cf03ad"
+
+[triggers]
+crons = ["*/15 * * * *"]

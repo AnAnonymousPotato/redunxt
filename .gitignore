@@ -46,3 +46,5 @@ archive/
 scratch/
 # Sync Data
 data/
+.wrangler/
+.dev.vars
